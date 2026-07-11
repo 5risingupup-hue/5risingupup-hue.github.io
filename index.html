@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Qin Zhao | Personal Homepage</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, "Microsoft YaHei", sans-serif;
+      line-height: 1.7;
+      color: #24292f;
+      background: #f6f8fa;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 900px;
+      margin: 50px auto;
+    }
+
+    .card {
+      background: white;
+      padding: 40px;
+      border-radius: 14px;
+      box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+      margin-bottom: 24px;
+    }
+
+    .profile {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+    }
+
+    .profile img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #eaeef2;
+    }
+
+    h1 {
+      margin: 0 0 10px;
+      font-size: 36px;
+    }
+
+    h2 {
+      margin-top: 0;
+      border-bottom: 2px solid #eaeef2;
+      padding-bottom: 10px;
+    }
+
+    .subtitle {
+      color: #57606a;
+      font-size: 18px;
+    }
+
+    a {
+      color: #0969da;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .links {
+      margin-top: 20px;
+    }
+
+    .links a {
+      display: inline-block;
+      margin-right: 16px;
+      margin-bottom: 8px;
+      font-weight: bold;
+    }
+
+    .tag {
+      display: inline-block;
+      background: #ddf4ff;
+      color: #0969da;
+      border-radius: 20px;
+      padding: 5px 12px;
+      margin: 4px;
+      font-size: 14px;
+    }
+
+    footer {
+      text-align: center;
+      color: #6e7781;
+      padding: 20px;
+    }
+
+    @media (max-width: 650px) {
+      .profile {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .card {
+        padding: 25px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <section class="card profile">
+      <!-- 将 avatar.jpg 上传到仓库后即可显示头像 -->
+      <img src="avatar.jpg" alt="Qin Zhao">
+
+      <div>
+        <h1>Qin Zhao</h1>
+
+        <p class="subtitle">
+          Computer Science Undergraduate
+        </p>
+
+        <p>
+          Harbin Institute of Technology
+        </p>
+
+        <p>
+          I am interested in graph machine learning,
+          graph anomaly detection and trustworthy artificial intelligence.
+        </p>
+
+        <div class="links">
+          <a href="https://github.com/5risingupup-hue" target="_blank">
+            GitHub
+          </a>
+
+          <a href="https://orcid.org/0009-0001-0911-3533" target="_blank">
+            ORCID
+          </a>
+
+          <a href="mailto:你的邮箱">
+            Email
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>About Me</h2>
+
+      <p>
+        I am an undergraduate student majoring in Computer Science.
+        My current research focuses on graph anomaly detection,
+        detector selection and graph reliability evaluation.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Research Interests</h2>
+
+      <span class="tag">Graph Anomaly Detection</span>
+      <span class="tag">Graph Neural Networks</span>
+      <span class="tag">Machine Learning</span>
+      <span class="tag">Trustworthy AI</span>
+      <span class="tag">Data Mining</span>
+    </section>
+
+    <section class="card">
+      <h2>Research</h2>
+
+      <h3>Graph Anomaly Detection</h3>
+
+      <p>
+        Investigating whether graph structure provides reliable gains
+        for anomaly detection and how to automatically select suitable
+        detector families under limited supervision.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Projects</h2>
+
+      <h3>Graph Anomaly Detection Benchmark Research</h3>
+
+      <p>
+        Conducted systematic experiments based on graph anomaly
+        detection benchmarks and evaluated the relationship between
+        graph structure, supervision and detector performance.
+      </p>
+
+      <p>
+        <a href="https://github.com/5risingupup-hue">
+          View projects on GitHub →
+        </a>
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Education</h2>
+
+      <p>
+        <strong>Harbin Institute of Technology</strong><br>
+        Undergraduate Student in Computer Science
+      </p>
+    </section>
+
+    <footer>
+      © 2026 Qin Zhao · Powered by GitHub Pages
+    </footer>
+
+  </div>
+
+</body>
+</html>
